@@ -16,8 +16,8 @@ header {
   box-sizing: border-box;
   width: 100%;
   min-height: 70px;
-  padding: 1em 4em;
-  margin-top: 3em;
+  padding: 0.5em 3.5em;
+  margin-top: 1.15em;
   background: white;
   display: flex;
   align-items: flex-start;
@@ -40,7 +40,7 @@ nav.lang > :not(:first-child) {
 
 @media not all and (max-width: 750px) {
   header.sticky { position: sticky; top: 0 }
-  header.sticky > nav { position: sticky; top: 2.7em }
+  header.sticky > nav { position: sticky; top: 1.15em }
 }
 
 /* typography ***********************************/
